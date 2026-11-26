@@ -174,7 +174,7 @@ set incsearch
 set gdefault
 
 if executable('rg')
-  set grepprg=rg\ --vimgrep\ --no-heading
+  set grepprg=rg\ --vimgrep\ --no-heading\ --hidden
   set grepformat=%f:%l:%m
 endif
 
